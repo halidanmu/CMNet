@@ -1,0 +1,9 @@
+h5py
+MedPy
+numpy
+scipy
+SimpleITK
+tensorboardX
+torch
+torchvision
+tqdm
